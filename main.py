@@ -10,7 +10,7 @@ Veel üks osa Netflixist!
  """
 #Alusta programmi.
 #Küsi kasutajalt: "Mis päev on homme? (tööpäev/puhkepäev)".
-#Salvesta castus muutujasse day.
+#Salvesta vastus muutujasse day.
 #Kui day on võrdne sõnaga "tööpäev", siis väljasta ekraanile: "Ma lähen magama, head ööd!".
 #Muidu, kui day on võrdne sõnaga "puhkepäev", siis väljasta ekraanile: "Veel üks osa Netflixist".
 #Muidu (kui sisestus ei olnud õige), siis väljasta ekraanile "Vale väärtus".
